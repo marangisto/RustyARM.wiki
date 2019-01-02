@@ -7,7 +7,9 @@ To talk to the SAM boot-loader you need the bossac tool:
 `sudo apt install bossa-cli`
 
 You can then run:
- `marten@vaporeon:/etc/udev/rules.d$ bossac --port=ttyACM0 --info
+`bossac --port=ttyACM0 --info`
+
+```
 Device       : ATSAM3X8
 Chip ID      : 285e0a60
 Version      : v1.1 Dec 15 2010 19:25:04
@@ -20,4 +22,4 @@ Lock Regions : 32
 Locked       : none
 Security     : false
 Boot Flash   : false
-`
+```
