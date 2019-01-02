@@ -23,3 +23,7 @@ Locked       : none
 Security     : false
 Boot Flash   : false
 ```
+
+Get the Rust cross-compilation support for this platform:
+
+`rustup target add thumbv7m-none-eabi`
